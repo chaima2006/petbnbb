@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app\\\\search\\\\page.jsx -> ../../components/Map\":{\"id\":\"app\\\\search\\\\page.jsx -> ../../components/Map\",\"files\":[\"static/css/_app-pages-browser_components_Map_jsx.css\",\"static/chunks/_app-pages-browser_components_Map_jsx.js\"]}}"
